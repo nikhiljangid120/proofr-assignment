@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "st-01",
+    "founder_name": "Soham Ganatra",
+    "role": "Co-Founder & CEO",
+    "company": "Composio",
+    "domain": "composio.dev",
+    "location": "Bengaluru, KA",
+    "sector": "AI Agents & Tooling",
+    "stage": "Seed ($4.2M+)",
+    "founded_year": 2023,
+    "website": "https://composio.dev",
+    "education": {
+      "school": "IIT Bombay",
+      "degree": "B.Tech, Computer Science & Engineering",
+      "period": "2014 - 2018"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Composio",
+        "period": "2023 - Present",
+        "highlight": "Building the open-source integration layer and tool-calling platform for AI agents (250+ tools, MCP support)."
+      },
+      {
+        "role": "Software Engineer & Product",
+        "company": "Rippling / Early Startups",
+        "period": "2018 - 2023",
+        "highlight": "Worked on developer infrastructure, SaaS integrations, and workflow automation."
+      }
+    ],
+    "tech_stack": ["TypeScript", "Python", "MCP", "LLM Tool Calling", "REST APIs", "Docker", "PostgreSQL", "React"],
+    "interests": ["Agentic AI", "Open Source", "Model Context Protocol", "Developer Tools", "Hackathons"],
+    "why_work_here": "Core infrastructure for AI agent tool calling and MCP - direct overlap with agentic orchestration and fast shipping culture.",
+    "recent_signal": "Launched open-source MCP server integrations and scaled to 25k+ GitHub stars.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-02",
+    "founder_name": "Rohit Agarwal",
+    "role": "Co-Founder & CEO",
+    "company": "Portkey",
+    "domain": "portkey.ai",
+    "location": "Bengaluru, KA",
+    "sector": "LLMOps & AI Gateway",
+    "stage": "Seed ($3M)",
+    "founded_year": 2023,
+    "website": "https://portkey.ai",
+    "education": {
+      "school": "IIT Kharagpur",
+      "degree": "B.Tech, Computer Science",
+      "period": "2012 - 2016"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Portkey",
+        "period": "2023 - Present",
+        "highlight": "Open-source AI Gateway routing 10B+ tokens with fallbacks, guardrails, and observability."
+      },
+      {
+        "role": "Co-Founder",
+        "company": "GoComet",
+        "period": "2016 - 2022",
+        "highlight": "Scaled B2B SaaS supply-chain visibility platform globally."
+      }
+    ],
+    "tech_stack": ["TypeScript", "Node.js", "PostgreSQL", "Docker", "Kubernetes", "LLM Gateway", "SSE", "REST APIs"],
+    "interests": ["AI Infrastructure", "Open Source", "Low-latency Gateways", "Distributed Systems"],
+    "why_work_here": "High-throughput TypeScript AI Gateway with real production traffic, observability, and open-source core.",
+    "recent_signal": "Open-sourced the Portkey AI Gateway with native MCP and multi-provider routing.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-03",
+    "founder_name": "Vihaar Nandigala",
+    "role": "Co-Founder & CEO",
+    "company": "Plane",
+    "domain": "plane.so",
+    "location": "Bengaluru, KA",
+    "sector": "Developer Tools / Open Source",
+    "stage": "Seed / Series A",
+    "founded_year": 2022,
+    "website": "https://plane.so",
+    "education": {
+      "school": "JNTU Hyderabad",
+      "degree": "B.Tech, Computer Science",
+      "period": "2014 - 2018"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Plane",
+        "period": "2022 - Present",
+        "highlight": "Open-source project management alternative to Jira with 33k+ GitHub stars."
+      },
+      {
+        "role": "Product & Engineering",
+        "company": "Soulpage IT",
+        "period": "2018 - 2022",
+        "highlight": "Led full-stack web engineering and enterprise SaaS delivery."
+      }
+    ],
+    "tech_stack": ["TypeScript", "Next.js", "React", "Python", "PostgreSQL", "Docker", "Tailwind CSS"],
+    "interests": ["Open Source", "Product Craft", "Developer Productivity", "UI/UX"],
+    "why_work_here": "One of India's fastest-growing open-source developer products with obsessive frontend and backend craft.",
+    "recent_signal": "Crossed 33k+ GitHub stars and shipped Plane AI project intelligence.",
+    "hometown_or_hub": "Hyderabad"
+  },
+  {
+    "id": "st-04",
+    "founder_name": "Arpit Mohan",
+    "role": "Co-Founder & CTO",
+    "company": "Appsmith",
+    "domain": "appsmith.com",
+    "location": "Bengaluru, KA",
+    "sector": "Developer Tools / Low-Code",
+    "stage": "Series B ($51M)",
+    "founded_year": 2019,
+    "website": "https://appsmith.com",
+    "education": {
+      "school": "IIIT Hyderabad",
+      "degree": "B.Tech, Computer Science",
+      "period": "2008 - 2012"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CTO",
+        "company": "Appsmith",
+        "period": "2019 - Present",
+        "highlight": "Open-source internal tool builder used by 10,000+ engineering teams worldwide."
+      },
+      {
+        "role": "VP of Engineering",
+        "company": "Exotel",
+        "period": "2014 - 2019",
+        "highlight": "Scaled cloud telephony APIs and real-time distributed systems."
+      }
+    ],
+    "tech_stack": ["TypeScript", "React", "Node.js", "Docker", "Kubernetes", "PostgreSQL", "REST APIs"],
+    "interests": ["Open Source", "Internal Tooling", "Developer Experience", "Kubernetes"],
+    "why_work_here": "Deep TypeScript + React + K8s engineering challenges on a globally adopted open-source codebase.",
+    "recent_signal": "Launched Appsmith AI agents for automated internal workflow generation.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-05",
+    "founder_name": "Vivek Raghavan",
+    "role": "Co-Founder",
+    "company": "Sarvam AI",
+    "domain": "sarvam.ai",
+    "location": "Bengaluru, KA",
+    "sector": "Foundation Models & Voice AI",
+    "stage": "Series A ($41M)",
+    "founded_year": 2023,
+    "website": "https://sarvam.ai",
+    "education": {
+      "school": "IIT Delhi / Carnegie Mellon",
+      "degree": "PhD, Electrical & Computer Engineering",
+      "period": "1996 - 2002"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder",
+        "company": "Sarvam AI",
+        "period": "2023 - Present",
+        "highlight": "Building sovereign full-stack generative AI, Indic LLMs, and low-latency voice agents."
+      },
+      {
+        "role": "Chief AI Mentor",
+        "company": "AI4Bharat / EkStep",
+        "period": "2018 - 2023",
+        "highlight": "Architected Aadhaar-scale digital public infrastructure and open-source Indic AI."
+      }
+    ],
+    "tech_stack": ["Python", "RAG", "LLM", "Vector Search", "Kubernetes", "REST APIs", "SSE"],
+    "interests": ["Indic AI", "Voice Agents", "Open Source AI", "Research"],
+    "why_work_here": "India's flagship AI lab shipping production voice + RAG agents at population scale.",
+    "recent_signal": "Released Sarvam 2B and Bulbul voice APIs for enterprise Indic workflows.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-06",
+    "founder_name": "Sudarshan Kamath",
+    "role": "Founder & CEO",
+    "company": "Smallest.ai",
+    "domain": "smallest.ai",
+    "location": "Bengaluru, KA",
+    "sector": "Voice AI & Real-Time Streaming",
+    "stage": "Seed ($8M)",
+    "founded_year": 2023,
+    "website": "https://smallest.ai",
+    "education": {
+      "school": "IIT Guwahati",
+      "degree": "B.Tech, Electronics & Communication",
+      "period": "2014 - 2018"
+    },
+    "experience": [
+      {
+        "role": "Founder & CEO",
+        "company": "Smallest.ai",
+        "period": "2023 - Present",
+        "highlight": "Ultra-low-latency (<100ms) text-to-speech and full-duplex voice AI agents."
+      },
+      {
+        "role": "ML Engineer",
+        "company": "BosonQ / DeepTech",
+        "period": "2019 - 2023",
+        "highlight": "Worked on model compression, quantization, and real-time inference."
+      }
+    ],
+    "tech_stack": ["Python", "TypeScript", "SSE", "WebSockets", "Docker", "Kubernetes", "React"],
+    "interests": ["Low-latency Inference", "Voice AI", "Real-time Streaming", "Startups"],
+    "why_work_here": "Sub-100ms streaming inference and real-time voice agent orchestration.",
+    "recent_signal": "Launched Lightning v2 TTS model with sub-100ms latency for enterprise voice agents.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-07",
+    "founder_name": "Tanmai Gopal",
+    "role": "Co-Founder & CEO",
+    "company": "Hasura",
+    "domain": "hasura.io",
+    "location": "Bengaluru, KA",
+    "sector": "Data & API Infrastructure",
+    "stage": "Series C ($136M)",
+    "founded_year": 2017,
+    "website": "https://hasura.io",
+    "education": {
+      "school": "IIT Madras",
+      "degree": "B.Tech & M.Tech, Computer Science",
+      "period": "2006 - 2011"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Hasura",
+        "period": "2017 - Present",
+        "highlight": "Instant GraphQL & data federation layer over PostgreSQL and enterprise data sources."
+      }
+    ],
+    "tech_stack": ["PostgreSQL", "TypeScript", "GraphQL", "Docker", "Kubernetes", "REST APIs", "MCP"],
+    "interests": ["PostgreSQL", "Developer Tools", "Data Engineering", "Open Source"],
+    "why_work_here": "World-class PostgreSQL and API infrastructure engineering born in India.",
+    "recent_signal": "Launched PromptQL for natural-language querying with deterministic data plans.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-08",
+    "founder_name": "Girish Redekar",
+    "role": "Co-Founder & CEO",
+    "company": "Sprinto",
+    "domain": "sprinto.com",
+    "location": "Bengaluru, KA",
+    "sector": "Security & Compliance SaaS",
+    "stage": "Series B ($31.8M)",
+    "founded_year": 2020,
+    "website": "https://sprinto.com",
+    "education": {
+      "school": "BITS Pilani",
+      "degree": "B.E., Computer Science",
+      "period": "2006 - 2010"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Sprinto",
+        "period": "2020 - Present",
+        "highlight": "Automated SOC2, ISO 27001, and cloud security compliance for fast-growing SaaS."
+      },
+      {
+        "role": "Co-Founder",
+        "company": "Recruiterbox",
+        "period": "2011 - 2018",
+        "highlight": "Built and exited global hiring SaaS product."
+      }
+    ],
+    "tech_stack": ["TypeScript", "Node.js", "React", "PostgreSQL", "Azure", "Docker", "REST APIs"],
+    "interests": ["B2B SaaS", "Security Automation", "Cloud Infrastructure", "AI Workflows"],
+    "why_work_here": "Repeat founder building high-craft TypeScript + cloud integration pipelines.",
+    "recent_signal": "Expanded AI-powered automated evidence collection across AWS, Azure, and GCP.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-09",
+    "founder_name": "Srikrishnan Ganesan",
+    "role": "Co-Founder & CEO",
+    "company": "RocketLane",
+    "domain": "rocketlane.com",
+    "location": "Chennai, TN",
+    "sector": "B2B Customer Onboarding SaaS",
+    "stage": "Series B ($45M)",
+    "founded_year": 2020,
+    "website": "https://rocketlane.com",
+    "education": {
+      "school": "NIT Trichy",
+      "degree": "B.Tech, Computer Science",
+      "period": "2004 - 2008"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "RocketLane",
+        "period": "2020 - Present",
+        "highlight": "Collaborative customer onboarding and PSA platform for B2B SaaS teams."
+      },
+      {
+        "role": "Co-Founder",
+        "company": "Konotor (acq. Freshworks)",
+        "period": "2012 - 2015",
+        "highlight": "Built mobile-first customer messaging SDK acquired by Freshworks."
+      }
+    ],
+    "tech_stack": ["React", "TypeScript", "Node.js", "PostgreSQL", "Tailwind CSS", "AI Agents"],
+    "interests": ["SaaS UX", "AI Copilots", "Product Engineering", "Customer Success"],
+    "why_work_here": "Known for ultra-clean SaaS UI/UX and high-velocity product engineering.",
+    "recent_signal": "Rolled out Nitro AI agents for automated project status and onboarding docs.",
+    "hometown_or_hub": "Chennai"
+  },
+  {
+    "id": "st-10",
+    "founder_name": "Amit Kumar",
+    "role": "Founder & CEO",
+    "company": "Weekday",
+    "domain": "weekday.works",
+    "location": "Bengaluru, KA",
+    "sector": "Hiring & Career-Tech",
+    "stage": "YC W21 / Seed",
+    "founded_year": 2021,
+    "website": "https://weekday.works",
+    "education": {
+      "school": "IIT Delhi",
+      "degree": "B.Tech, Mechanical Engineering",
+      "period": "2009 - 2013"
+    },
+    "experience": [
+      {
+        "role": "Founder & CEO",
+        "company": "Weekday",
+        "period": "2021 - Present",
+        "highlight": "AI-assisted engineering hiring platform using GitHub signals and warm referrals."
+      }
+    ],
+    "tech_stack": ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "RAG", "Python"],
+    "interests": ["Hiring Tech", "Developer Signals", "Growth Engineering", "AI Matching"],
+    "why_work_here": "Direct intersection of career-tech, developer signals, and AI matching.",
+    "recent_signal": "Built automated candidate-to-role matching using open-source GitHub activity.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-11",
+    "founder_name": "Nikunj Kothari",
+    "role": "Founder",
+    "company": "Cutshort",
+    "domain": "cutshort.io",
+    "location": "Pune, MH",
+    "sector": "Hiring & Career-Tech",
+    "stage": "Seed / Profitable",
+    "founded_year": 2015,
+    "website": "https://cutshort.io",
+    "education": {
+      "school": "BITS Pilani",
+      "degree": "B.E., Computer Science",
+      "period": "2005 - 2009"
+    },
+    "experience": [
+      {
+        "role": "Founder",
+        "company": "Cutshort",
+        "period": "2015 - Present",
+        "highlight": "AI-powered tech hiring network connecting 25,000+ Indian startups with engineers."
+      }
+    ],
+    "tech_stack": ["React", "Node.js", "TypeScript", "PostgreSQL", "Python", "NLP"],
+    "interests": ["Tech Hiring", "AI Matching", "Startup Ecosystem", "Bootstrapping"],
+    "why_work_here": "Deeply embedded in Indian startup tech hiring with real AI matching workflows.",
+    "recent_signal": "Launched AI skill verification and automated founder outreach workflows.",
+    "hometown_or_hub": "Pune"
+  },
+  {
+    "id": "st-12",
+    "founder_name": "Ankit Aggarwal",
+    "role": "Founder & CEO",
+    "company": "Unstop",
+    "domain": "unstop.com",
+    "location": "New Delhi, DL",
+    "sector": "Career-Tech & Hackathons",
+    "stage": "Growth ($5M+)",
+    "founded_year": 2017,
+    "website": "https://unstop.com",
+    "education": {
+      "school": "Delhi Technological University (DTU)",
+      "degree": "B.Tech & MBA",
+      "period": "2006 - 2012"
+    },
+    "experience": [
+      {
+        "role": "Founder & CEO",
+        "company": "Unstop",
+        "period": "2017 - Present",
+        "highlight": "India's largest student & early-career talent engagement and hackathon platform (15M+ users)."
+      }
+    ],
+    "tech_stack": ["React", "Next.js", "Node.js", "MySQL", "PostgreSQL", "Docker", "Tailwind CSS"],
+    "interests": ["Hackathons", "Student Talent", "Gamified Learning", "Career Tech"],
+    "why_work_here": "Massive scale in student hackathons, DSA practice, and early-career hiring.",
+    "recent_signal": "Scaled AI mock interviews and automated coding assessments across 10,000+ campuses.",
+    "hometown_or_hub": "Delhi NCR"
+  },
+  {
+    "id": "st-13",
+    "founder_name": "Ishaan Sharma",
+    "role": "Co-Founder",
+    "company": "MarkitUp / AI Creator Tools",
+    "domain": "markitup.in",
+    "location": "Bengaluru, KA",
+    "sector": "Consumer AI & Creator Tech",
+    "stage": "Bootstrapped / Angel",
+    "founded_year": 2021,
+    "website": "https://markitup.in",
+    "education": {
+      "school": "BITS Pilani (Goa)",
+      "degree": "B.E., Electrical & Electronics",
+      "period": "2019 - 2023"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder",
+        "company": "MarkitUp",
+        "period": "2021 - Present",
+        "highlight": "Distribution-first tech media and developer growth agency."
+      }
+    ],
+    "tech_stack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "AI Workflows"],
+    "interests": ["Distribution", "Developer Content", "Consumer AI", "Startups"],
+    "why_work_here": "Distribution-first mindset combining engineering with high-velocity consumer growth.",
+    "recent_signal": "Expanding developer-focused AI tool launches and community distribution.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-14",
+    "founder_name": "Harshil Mathur",
+    "role": "Co-Founder & CEO",
+    "company": "Razorpay",
+    "domain": "razorpay.com",
+    "location": "Bengaluru, KA",
+    "sector": "Fintech & Payments",
+    "stage": "Series F ($740M+)",
+    "founded_year": 2014,
+    "website": "https://razorpay.com",
+    "education": {
+      "school": "IIT Roorkee",
+      "degree": "B.Tech, Computer Science",
+      "period": "2009 - 2013"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Razorpay",
+        "period": "2014 - Present",
+        "highlight": "India's full-stack payments and banking infrastructure for startups and enterprises."
+      }
+    ],
+    "tech_stack": ["TypeScript", "React", "Go", "PostgreSQL", "Kubernetes", "Docker", "REST APIs"],
+    "interests": ["Developer-first Fintech", "APIs", "Distributed Systems", "Jaipur / Rajasthan Tech"],
+    "why_work_here": "Founded by an IIT Roorkee alumnus who built developer-first APIs from Jaipur/Bengaluru.",
+    "recent_signal": "Launched Razorpay Ray AI concierge and agentic checkout APIs.",
+    "hometown_or_hub": "Jaipur"
+  },
+  {
+    "id": "st-15",
+    "founder_name": "Kunal Shah",
+    "role": "Founder",
+    "company": "CRED",
+    "domain": "cred.club",
+    "location": "Bengaluru, KA",
+    "sector": "Consumer Fintech",
+    "stage": "Series F",
+    "founded_year": 2018,
+    "website": "https://cred.club",
+    "education": {
+      "school": "Wilson College, Mumbai",
+      "degree": "B.A., Philosophy",
+      "period": "2000 - 2003"
+    },
+    "experience": [
+      {
+        "role": "Founder",
+        "company": "CRED",
+        "period": "2018 - Present",
+        "highlight": "High-craft consumer fintech platform for creditworthy Indians."
+      },
+      {
+        "role": "Co-Founder",
+        "company": "FreeCharge",
+        "period": "2010 - 2015",
+        "highlight": "Built and exited digital payments platform to Snapdeal."
+      }
+    ],
+    "tech_stack": ["React", "TypeScript", "PostgreSQL", "Kubernetes", "Docker", "Design Systems"],
+    "interests": ["Design Craft", "Consumer Psychology", "Fintech", "First Principles"],
+    "why_work_here": "Unmatched bar for consumer UI/UX craft and high-ownership product engineering.",
+    "recent_signal": "Shipped CRED AI financial insights and conversational money management.",
+    "hometown_or_hub": "Mumbai"
+  },
+  {
+    "id": "st-16",
+    "founder_name": "Aakrit Vaish",
+    "role": "Co-Founder & CEO",
+    "company": "Haptik (Jio Haptik)",
+    "domain": "haptik.ai",
+    "location": "Mumbai, MH",
+    "sector": "Conversational & Agentic AI",
+    "stage": "Acquired / Enterprise AI",
+    "founded_year": 2013,
+    "website": "https://haptik.ai",
+    "education": {
+      "school": "UIUC",
+      "degree": "B.S., Industrial Engineering",
+      "period": "2006 - 2010"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Haptik",
+        "period": "2013 - Present",
+        "highlight": "Enterprise conversational AI and WhatsApp agentic workflows."
+      }
+    ],
+    "tech_stack": ["Python", "Node.js", "React", "RAG", "LLM Tool Calling", "Docker", "PostgreSQL"],
+    "interests": ["Agentic AI", "WhatsApp Bots", "RAG Pipelines", "Enterprise AI"],
+    "why_work_here": "Pioneers in conversational AI and RAG pipelines at massive Indian consumer scale.",
+    "recent_signal": "Launched Contakt AI agent platform with multi-step tool calling.",
+    "hometown_or_hub": "Mumbai"
+  },
+  {
+    "id": "st-17",
+    "founder_name": "Nakul Aggarwal",
+    "role": "Co-Founder & CTO",
+    "company": "BrowserStack",
+    "domain": "browserstack.com",
+    "location": "Mumbai, MH",
+    "sector": "Developer Testing Infrastructure",
+    "stage": "Series B ($250M)",
+    "founded_year": 2011,
+    "website": "https://browserstack.com",
+    "education": {
+      "school": "IIT Bombay",
+      "degree": "B.Tech, Computer Science",
+      "period": "2002 - 2006"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CTO",
+        "company": "BrowserStack",
+        "period": "2011 - Present",
+        "highlight": "Global cloud web & mobile testing infrastructure used by 50,000+ teams."
+      }
+    ],
+    "tech_stack": ["TypeScript", "Node.js", "React", "Docker", "Kubernetes", "Linux", "PostgreSQL"],
+    "interests": ["Developer Infrastructure", "Distributed Systems", "AI Test Automation"],
+    "why_work_here": "Deep containerization, Kubernetes, and browser orchestration challenges.",
+    "recent_signal": "Launched AI-driven self-healing test agents across real device clouds.",
+    "hometown_or_hub": "Mumbai"
+  },
+  {
+    "id": "st-18",
+    "founder_name": "Abhinav Asthana",
+    "role": "Co-Founder & CEO",
+    "company": "Postman",
+    "domain": "postman.com",
+    "location": "Bengaluru, KA",
+    "sector": "API Platform & Developer Tools",
+    "stage": "Series D ($433M)",
+    "founded_year": 2014,
+    "website": "https://postman.com",
+    "education": {
+      "school": "BITS Pilani (Goa)",
+      "degree": "B.E., Computer Science",
+      "period": "2006 - 2010"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Postman",
+        "period": "2014 - Present",
+        "highlight": "World's leading API platform with 35M+ developers."
+      }
+    ],
+    "tech_stack": ["TypeScript", "Node.js", "React", "REST APIs", "MCP", "Docker", "PostgreSQL"],
+    "interests": ["API Design", "MCP Servers", "Developer Tools", "Open Source"],
+    "why_work_here": "The gold standard for API tooling and now building MCP & agentic API workflows.",
+    "recent_signal": "Released Postman AI Agent Builder and native MCP server testing.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-19",
+    "founder_name": "Ishaan Bhola",
+    "role": "Co-Founder",
+    "company": "SuperAGI",
+    "domain": "superagi.com",
+    "location": "Bengaluru, KA",
+    "sector": "Autonomous AI Agents",
+    "stage": "Seed",
+    "founded_year": 2023,
+    "website": "https://superagi.com",
+    "education": {
+      "school": "IIT Roorkee",
+      "degree": "B.Tech",
+      "period": "2013 - 2017"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder",
+        "company": "SuperAGI",
+        "period": "2023 - Present",
+        "highlight": "Open-source autonomous AI agent framework and AI-native CRM/outreach suite."
+      }
+    ],
+    "tech_stack": ["Python", "TypeScript", "Next.js", "PostgreSQL", "pgvector", "Docker", "LLM Tool Calling"],
+    "interests": ["Autonomous Agents", "Open Source", "RAG", "AI Outreach"],
+    "why_work_here": "Open-source autonomous agents + pgvector + tool orchestration at the core.",
+    "recent_signal": "Scaled SuperAGI open-source agent framework to 15k+ GitHub stars.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-20",
+    "founder_name": "Kailash Nadh",
+    "role": "CTO",
+    "company": "Zerodha (Rainmatter)",
+    "domain": "zerodha.com",
+    "location": "Bengaluru, KA",
+    "sector": "Fintech & Open Source Tech",
+    "stage": "Bootstrapped",
+    "founded_year": 2010,
+    "website": "https://zerodha.tech",
+    "education": {
+      "school": "Middlesex University",
+      "degree": "PhD, Artificial Intelligence & Computational Linguistics",
+      "period": "2007 - 2011"
+    },
+    "experience": [
+      {
+        "role": "CTO",
+        "company": "Zerodha",
+        "period": "2013 - Present",
+        "highlight": "Built India's largest brokerage tech stack with a lean, FOSS-first engineering team."
+      }
+    ],
+    "tech_stack": ["Go", "Python", "PostgreSQL", "React", "TypeScript", "Linux", "Docker"],
+    "interests": ["FOSS", "Frugal Engineering", "High-Scale Systems", "PostgreSQL"],
+    "why_work_here": "Legendary frugal, open-source-first engineering culture with zero bloat.",
+    "recent_signal": "Published open-source PostgreSQL and high-throughput Kite engineering writeups.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-21",
+    "founder_name": "Rishabh Garg",
+    "role": "Co-Founder",
+    "company": "Fyno",
+    "domain": "fyno.io",
+    "location": "Bengaluru, KA",
+    "sector": "Notification & Communication APIs",
+    "stage": "Seed ($4M)",
+    "founded_year": 2022,
+    "website": "https://fyno.io",
+    "education": {
+      "school": "NIT Kurukshetra",
+      "degree": "B.Tech, Computer Science",
+      "period": "2008 - 2012"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder",
+        "company": "Fyno",
+        "period": "2022 - Present",
+        "highlight": "Unified API orchestration for email, WhatsApp, SMS, and push notifications."
+      }
+    ],
+    "tech_stack": ["Node.js", "TypeScript", "React", "PostgreSQL", "Docker", "REST APIs"],
+    "interests": ["Developer APIs", "Messaging Infrastructure", "Deliverability"],
+    "why_work_here": "Clean TypeScript/Node.js API orchestration and email deliverability engineering.",
+    "recent_signal": "Launched smart routing and real-time delivery analytics for Indian fintechs.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-22",
+    "founder_name": "Anshuman Singh",
+    "role": "Co-Founder",
+    "company": "Scaler (InterviewBit)",
+    "domain": "scaler.com",
+    "location": "Bengaluru, KA",
+    "sector": "EdTech & Engineering Upskilling",
+    "stage": "Series B ($76M)",
+    "founded_year": 2019,
+    "website": "https://scaler.com",
+    "education": {
+      "school": "IIIT Hyderabad",
+      "degree": "B.Tech, Computer Science",
+      "period": "2006 - 2010"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder",
+        "company": "Scaler",
+        "period": "2019 - Present",
+        "highlight": "Built India's premier DSA & system design upskilling platform."
+      },
+      {
+        "role": "Tech Lead",
+        "company": "Facebook (Messenger)",
+        "period": "2010 - 2014",
+        "highlight": "Early engineer on Facebook Messenger infrastructure."
+      }
+    ],
+    "tech_stack": ["React", "Next.js", "Node.js", "PostgreSQL", "Python", "RAG", "AI Tutor"],
+    "interests": ["DSA", "Competitive Programming", "AI Adaptive Learning", "EdTech"],
+    "why_work_here": "Strong overlap with DSA mastery (500+ solved) and AI adaptive learning research.",
+    "recent_signal": "Launched AI-powered coding companion and adaptive interview prep.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-23",
+    "founder_name": "Prashant Warier",
+    "role": "Founder & CEO",
+    "company": "Qure.ai",
+    "domain": "qure.ai",
+    "location": "Mumbai, MH",
+    "sector": "Healthcare AI",
+    "stage": "Series D ($65M)",
+    "founded_year": 2016,
+    "website": "https://qure.ai",
+    "education": {
+      "school": "IIT Delhi / Georgia Tech",
+      "degree": "PhD, Industrial & Systems Engineering",
+      "period": "1999 - 2005"
+    },
+    "experience": [
+      {
+        "role": "Founder & CEO",
+        "company": "Qure.ai",
+        "period": "2016 - Present",
+        "highlight": "Deep-learning medical imaging AI deployed across 90+ countries."
+      }
+    ],
+    "tech_stack": ["Python", "Docker", "Kubernetes", "React", "PostgreSQL", "REST APIs"],
+    "interests": ["Applied AI", "Healthcare Impact", "Kubernetes Edge Deployment"],
+    "why_work_here": "High-impact AI engineering with strict clinical reliability and K8s edge deployments.",
+    "recent_signal": "Raised $65M Series D to scale AI radiology workflows globally.",
+    "hometown_or_hub": "Mumbai"
+  },
+  {
+    "id": "st-24",
+    "founder_name": "Gaurav Munjal",
+    "role": "Co-Founder & CEO",
+    "company": "Unacademy (Airlearn)",
+    "domain": "unacademy.com",
+    "location": "Bengaluru, KA",
+    "sector": "Consumer EdTech & AI",
+    "stage": "Series H",
+    "founded_year": 2015,
+    "website": "https://unacademy.com",
+    "education": {
+      "school": "NMIMS Mumbai",
+      "degree": "B.Tech, Computer Engineering",
+      "period": "2008 - 2012"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Unacademy",
+        "period": "2015 - Present",
+        "highlight": "Started in Jaipur/Mumbai and built India's largest consumer learning platform."
+      }
+    ],
+    "tech_stack": ["React", "Next.js", "TypeScript", "Python", "PostgreSQL", "AI Learning"],
+    "interests": ["Consumer AI", "Adaptive Learning", "Jaipur Founders", "Product"],
+    "why_work_here": "Jaipur roots + consumer AI language/learning products like Airlearn.",
+    "recent_signal": "Expanding Airlearn AI-first consumer language learning app globally.",
+    "hometown_or_hub": "Jaipur"
+  },
+  {
+    "id": "st-25",
+    "founder_name": "Deepinder Goyal",
+    "role": "Founder & CEO",
+    "company": "Eternal (Zomato)",
+    "domain": "zomato.com",
+    "location": "Gurugram, HR",
+    "sector": "Consumer Tech & Hyperlocal",
+    "stage": "Public (NSE: ETERNAL)",
+    "founded_year": 2008,
+    "website": "https://zomato.com",
+    "education": {
+      "school": "IIT Delhi",
+      "degree": "M.Tech, Mathematics & Computing",
+      "period": "2000 - 2005"
+    },
+    "experience": [
+      {
+        "role": "Founder & CEO",
+        "company": "Zomato / Eternal",
+        "period": "2008 - Present",
+        "highlight": "Scaled food delivery, Blinkit quick commerce, and District."
+      }
+    ],
+    "tech_stack": ["Go", "TypeScript", "React", "PostgreSQL", "Kubernetes", "Microservices"],
+    "interests": ["Consumer Scale", "Logistics", "AI Support", "High Ownership"],
+    "why_work_here": "Massive real-time logistics and consumer AI engineering in Delhi NCR.",
+    "recent_signal": "Launched Nugget AI customer-support agent platform built in-house.",
+    "hometown_or_hub": "Gurugram"
+  },
+  {
+    "id": "st-26",
+    "founder_name": "Sharad Sanghi",
+    "role": "Co-Founder & CEO",
+    "company": "Neysa",
+    "domain": "neysa.ai",
+    "location": "Mumbai, MH",
+    "sector": "AI Cloud & GPU Infrastructure",
+    "stage": "Series A ($50M)",
+    "founded_year": 2023,
+    "website": "https://neysa.ai",
+    "education": {
+      "school": "IIT Bombay / Columbia",
+      "degree": "B.Tech / M.S., Electrical Engineering",
+      "period": "1986 - 1991"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Neysa",
+        "period": "2023 - Present",
+        "highlight": "India's AI acceleration cloud platform managing GPU clusters and Kubernetes workloads."
+      }
+    ],
+    "tech_stack": ["Kubernetes", "Docker", "Linux", "Python", "React", "PostgreSQL", "Azure"],
+    "interests": ["GPU Cloud", "Kubernetes (K3s/K8s)", "AI Infrastructure", "MLOps"],
+    "why_work_here": "Deep Kubernetes, Docker, and cloud orchestration for AI workloads in India.",
+    "recent_signal": "Raised $50M to deploy sovereign AI GPU clouds across India.",
+    "hometown_or_hub": "Mumbai"
+  },
+  {
+    "id": "st-27",
+    "founder_name": "Mukund Jha",
+    "role": "Co-Founder & CEO",
+    "company": "Emergent",
+    "domain": "emergent.sh",
+    "location": "Bengaluru, KA",
+    "sector": "Agentic Coding & AI Apps",
+    "stage": "Seed / Series A",
+    "founded_year": 2024,
+    "website": "https://emergent.sh",
+    "education": {
+      "school": "IIT Kharagpur",
+      "degree": "B.Tech",
+      "period": "2008 - 2012"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Emergent",
+        "period": "2024 - Present",
+        "highlight": "Agentic software engineering platform turning prompts into production full-stack apps."
+      },
+      {
+        "role": "Co-Founder & CTO",
+        "company": "Dunzo",
+        "period": "2015 - 2023",
+        "highlight": "Built and scaled Dunzo's hyperlocal engineering systems."
+      }
+    ],
+    "tech_stack": ["TypeScript", "Python", "React", "Docker", "Kubernetes", "LLM Tool Calling", "MCP"],
+    "interests": ["Agentic Coding", "Full-Stack Automation", "Developer Tools"],
+    "why_work_here": "Cutting-edge agentic coding infrastructure built by proven Indian consumer-tech founders.",
+    "recent_signal": "Rapidly scaling multi-agent full-stack code generation and sandboxed execution.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-28",
+    "founder_name": "Ankush Sachdeva",
+    "role": "Co-Founder & CEO",
+    "company": "ShareChat",
+    "domain": "sharechat.com",
+    "location": "Bengaluru, KA",
+    "sector": "Consumer Social & AI Feeds",
+    "stage": "Series H",
+    "founded_year": 2015,
+    "website": "https://sharechat.com",
+    "education": {
+      "school": "IIT Kanpur",
+      "degree": "B.Tech, Computer Science",
+      "period": "2011 - 2015"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "ShareChat",
+        "period": "2015 - Present",
+        "highlight": "Built India's largest regional social & short-video AI recommendation engine."
+      }
+    ],
+    "tech_stack": ["Python", "TypeScript", "React", "Vector Search", "Kubernetes", "PostgreSQL"],
+    "interests": ["Recommendation Systems", "Hybrid Search", "Consumer AI"],
+    "why_work_here": "Massive-scale semantic vector retrieval and real-time ranking pipelines.",
+    "recent_signal": "Optimizing real-time hybrid retrieval for 300M+ monthly active users.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-29",
+    "founder_name": "Srinath Ravichandran",
+    "role": "Co-Founder & CEO",
+    "company": "Agnikul Cosmos",
+    "domain": "agnikul.in",
+    "location": "Chennai, TN",
+    "sector": "SpaceTech & DeepTech",
+    "stage": "Series B ($40M+)",
+    "founded_year": 2017,
+    "website": "https://agnikul.in",
+    "education": {
+      "school": "IIT Madras / UIUC",
+      "degree": "M.S., Aerospace Engineering",
+      "period": "2007 - 2011"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Agnikul Cosmos",
+        "period": "2017 - Present",
+        "highlight": "Built India's first private launchpad and 3D-printed semi-cryogenic rocket."
+      }
+    ],
+    "tech_stack": ["Python", "C++", "Linux", "Docker", "Telemetry UI", "React"],
+    "interests": ["DeepTech", "Telemetry Systems", "First-Principles Engineering"],
+    "why_work_here": "Mission-critical telemetry dashboards and embedded/C++ simulation software.",
+    "recent_signal": "Completed historic maiden launch of Agnibaan SOrTeD.",
+    "hometown_or_hub": "Chennai"
+  },
+  {
+    "id": "st-30",
+    "founder_name": "Shashank Kumar",
+    "role": "Co-Founder & CTO",
+    "company": "DeHaat",
+    "domain": "agrevolution.in",
+    "location": "Gurugram, HR",
+    "sector": "AgriTech & AI Advisory",
+    "stage": "Series E ($221M)",
+    "founded_year": 2012,
+    "website": "https://agrevolution.in",
+    "education": {
+      "school": "IIT Delhi",
+      "degree": "B.Tech",
+      "period": "2004 - 2008"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CTO",
+        "company": "DeHaat",
+        "period": "2012 - Present",
+        "highlight": "Full-stack agri-tech platform serving 2M+ Indian farmers with AI crop advisory."
+      }
+    ],
+    "tech_stack": ["Python", "Node.js", "React", "PostgreSQL", "RAG", "Docker"],
+    "interests": ["Applied AI", "Vernacular RAG", "Supply Chain Tech"],
+    "why_work_here": "Real-world vernacular RAG and logistics tech impacting millions of farmers.",
+    "recent_signal": "Deployed multimodal RAG advisory for regional crop diagnostics.",
+    "hometown_or_hub": "Gurugram"
+  },
+  {
+    "id": "st-31",
+    "founder_name": "Raghavendra Hunasgi",
+    "role": "Co-Founder",
+    "company": "Zocket",
+    "domain": "zocket.ai",
+    "location": "Chennai, TN",
+    "sector": "AI Marketing & Creative Tech",
+    "stage": "Seed ($3M)",
+    "founded_year": 2021,
+    "website": "https://zocket.ai",
+    "education": {
+      "school": "IIM / Engineering",
+      "degree": "MBA & B.E.",
+      "period": "2010 - 2015"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder",
+        "company": "Zocket",
+        "period": "2021 - Present",
+        "highlight": "Generative AI platform for SMB digital ads and creative automation."
+      }
+    ],
+    "tech_stack": ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "LLM"],
+    "interests": ["Generative AI", "SaaS", "Growth Automation"],
+    "why_work_here": "Fast-moving generative AI SaaS with full-stack TypeScript ownership.",
+    "recent_signal": "Launched AI ad-creative generation and automated campaign optimization.",
+    "hometown_or_hub": "Chennai"
+  },
+  {
+    "id": "st-32",
+    "founder_name": "Aadit Palicha",
+    "role": "Co-Founder & CEO",
+    "company": "Zepto",
+    "domain": "zeptonow.com",
+    "location": "Mumbai, MH",
+    "sector": "Quick Commerce",
+    "stage": "Series G ($1.3B+)",
+    "founded_year": 2021,
+    "website": "https://zeptonow.com",
+    "education": {
+      "school": "Stanford University (Dropout)",
+      "degree": "Computer Science",
+      "period": "2020 - 2021"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Zepto",
+        "period": "2021 - Present",
+        "highlight": "Scaled 10-minute delivery across India from zero to $5B valuation."
+      }
+    ],
+    "tech_stack": ["Go", "TypeScript", "React", "PostgreSQL", "Kubernetes", "Docker"],
+    "interests": ["High-velocity Execution", "Consumer Tech", "Logistics AI"],
+    "why_work_here": "Extreme execution speed and real-time inventory/routing systems.",
+    "recent_signal": "Scaling Zepto Cafe and AI-driven dark-store demand forecasting.",
+    "hometown_or_hub": "Mumbai"
+  },
+  {
+    "id": "st-33",
+    "founder_name": "Nikhil Kamath / Kailash",
+    "role": "Co-Founder",
+    "company": "True Beacon / WTFund",
+    "domain": "wtfund.in",
+    "location": "Bengaluru, KA",
+    "sector": "Venture & Young Founders",
+    "stage": "Fund / Ecosystem",
+    "founded_year": 2024,
+    "website": "https://wtfund.in",
+    "education": {
+      "school": "Self-taught",
+      "degree": "Entrepreneurship",
+      "period": "2006 - Present"
+    },
+    "experience": [
+      {
+        "role": "Founder",
+        "company": "WTFund",
+        "period": "2024 - Present",
+        "highlight": "Non-dilutive grant and mentorship fund for young Indian builders under 25."
+      }
+    ],
+    "tech_stack": ["Product", "AI", "Consumer Tech", "Fintech"],
+    "interests": ["Young Founders", "Zero-to-One", "Consumer AI", "India Tech"],
+    "why_work_here": "Backing under-25 builders shipping zero-to-one products in India.",
+    "recent_signal": "Selected second cohort of under-25 Indian tech founders.",
+    "hometown_or_hub": "Bengaluru"
+  },
+  {
+    "id": "st-34",
+    "founder_name": "Aravind Srinivas",
+    "role": "Co-Founder & CEO",
+    "company": "Perplexity (India Engineering / Research)",
+    "domain": "perplexity.ai",
+    "location": "Bengaluru / SF",
+    "sector": "AI Search & Hybrid RAG",
+    "stage": "Series D",
+    "founded_year": 2022,
+    "website": "https://perplexity.ai",
+    "education": {
+      "school": "IIT Madras / UC Berkeley",
+      "degree": "PhD, Computer Science",
+      "period": "2012 - 2021"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder & CEO",
+        "company": "Perplexity AI",
+        "period": "2022 - Present",
+        "highlight": "AI-native answer engine built on hybrid search, real-time citations, and SSE streaming."
+      }
+    ],
+    "tech_stack": ["Python", "TypeScript", "Hybrid Search", "RAG", "SSE", "Vector Search", "React"],
+    "interests": ["Hybrid Search", "RAG Citations", "IIT Madras", "AI Search"],
+    "why_work_here": "The exact architecture behind hybrid search + SSE streaming + source citations.",
+    "recent_signal": "Expanding India partnerships and real-time citation search.",
+    "hometown_or_hub": "Chennai"
+  },
+  {
+    "id": "st-35",
+    "founder_name": "Rohan Verma",
+    "role": "Co-Founder",
+    "company": "Wisflux Tech Labs",
+    "domain": "wisflux.com",
+    "location": "Jaipur, RJ",
+    "sector": "AI Engineering & SaaS Studio",
+    "stage": "Bootstrapped",
+    "founded_year": 2017,
+    "website": "https://wisflux.com",
+    "education": {
+      "school": "MNIT Jaipur / Engineering",
+      "degree": "B.Tech, Computer Science",
+      "period": "2010 - 2014"
+    },
+    "experience": [
+      {
+        "role": "Co-Founder",
+        "company": "Wisflux Tech Labs",
+        "period": "2017 - Present",
+        "highlight": "Jaipur-based product engineering studio building NestJS, PostgreSQL, and RAG systems."
+      }
+    ],
+    "tech_stack": ["NestJS", "TypeScript", "PostgreSQL", "pgvector", "React", "Docker"],
+    "interests": ["Jaipur Startup Ecosystem", "NestJS", "RAG Pipelines", "Clean Architecture"],
+    "why_work_here": "Strong Jaipur engineering roots with NestJS + pgvector + production SaaS.",
+    "recent_signal": "Shipping production RAG pipelines and TypeScript microservices from Jaipur.",
+    "hometown_or_hub": "Jaipur"
+  }
+]

@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment & Secrets (NEVER commit API keys or SMTP passwords)
+.env
+.env.local
+.env.*.local
+
+# Runtime user data & local test artifacts
+*.db
+*.sqlite3
+backend/sent_tests/
+backend/uploads/
+
+# Build outputs
+dist/
+build/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
